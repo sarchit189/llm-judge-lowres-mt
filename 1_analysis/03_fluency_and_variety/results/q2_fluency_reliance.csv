@@ -1,0 +1,6 @@
+language pair,base: fluency reliance,base_ci,trained: fluency reliance,trained_ci,change,change_ci,verdict
+en-bho_IN (all),-0.028,"[-0.064, 0.006]",-0.184,"[-0.215, -0.15]",-0.156,"[-0.203, -0.107]",training REDUCED it
+en-bho_IN (real Bhojpuri),-0.112,"[-0.148, -0.075]",-0.086,"[-0.12, -0.05]",0.026,"[-0.023, 0.073]",no clear change
+en-is_IS (all),0.036,"[0.004, 0.07]",-0.248,"[-0.28, -0.215]",-0.285,"[-0.328, -0.238]",training REDUCED it
+en-zh_CN (all),-0.073,"[-0.103, -0.038]",-0.143,"[-0.176, -0.112]",-0.07,"[-0.106, -0.034]",training REDUCED it
+cs-de_DE (all),0.014,"[-0.015, 0.043]",-0.052,"[-0.081, -0.023]",-0.066,"[-0.106, -0.024]",training REDUCED it

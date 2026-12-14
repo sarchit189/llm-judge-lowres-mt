@@ -1,0 +1,36 @@
+{
+  "adapter": "synthetic_formal_6915_pairs",
+  "lp": "en-bho_IN",
+  "n_systems": 7,
+  "systems": [
+    "Gemini-2.5-Pro",
+    "Claude-4",
+    "GPT-4.1",
+    "DeepSeek-V3",
+    "Llama-4-Maverick",
+    "CommandA",
+    "Gemma-3-27B"
+  ],
+  "spearman_rho": 0.4286,
+  "p_value": 0.3374,
+  "baseline_rho": 0.248,
+  "delta": 0.1806,
+  "judge_scores": {
+    "Gemini-2.5-Pro": 82.9367469879518,
+    "GPT-4.1": 83.75,
+    "Llama-4-Maverick": 81.79758308157099,
+    "Claude-4": 82.2289156626506,
+    "DeepSeek-V3": 82.51506024096386,
+    "Gemma-3-27B": 82.9066265060241,
+    "CommandA": 81.43072289156626
+  },
+  "human_scores": {
+    "Gemini 2.5 Pro": 94.92328042328042,
+    "Claude 4": 83.15873015873017,
+    "GPT 4.1": 82.82275132275132,
+    "DeepSeek V3": 77.28042328042328,
+    "Llama 4 Maverick": 76.36243386243386,
+    "CommandA": 72.62433862433862,
+    "Gemma 3 27B": 56.03439153439153
+  }
+}

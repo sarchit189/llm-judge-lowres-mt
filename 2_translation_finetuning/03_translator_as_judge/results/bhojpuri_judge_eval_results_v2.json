@@ -1,0 +1,28 @@
+{
+  "language": "bhojpuri",
+  "lp": "en-bho_IN",
+  "adapter": "bhojpuri_synthetic_6915",
+  "n_systems": 7,
+  "spearman_rho": 0.1071,
+  "p_value": 0.8192,
+  "baseline_rho": 0.248,
+  "delta": -0.1409,
+  "judge_scores": {
+    "DeepSeek-V3": 82.62048192771084,
+    "CommandA": 81.61144578313252,
+    "GPT-4.1": 83.59939759036145,
+    "Gemini-2.5-Pro": 82.98192771084338,
+    "Gemma-3-27B": 83.16265060240964,
+    "Claude-4": 82.48493975903614,
+    "Llama-4-Maverick": 82.55287009063444
+  },
+  "human_scores": {
+    "Gemini 2.5 Pro": 94.92328042328042,
+    "Claude 4": 83.15873015873017,
+    "GPT 4.1": 82.82275132275132,
+    "DeepSeek V3": 77.28042328042328,
+    "Llama 4 Maverick": 76.36243386243386,
+    "CommandA": 72.62433862433862,
+    "Gemma 3 27B": 56.03439153439153
+  }
+}

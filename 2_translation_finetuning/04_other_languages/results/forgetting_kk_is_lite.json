@@ -1,0 +1,132 @@
+{
+  "kazakh": {
+    "deu_Latn": {
+      "language": "German",
+      "tier": "High",
+      "base_chrf": 56.35,
+      "finetuned_chrf": 55.58,
+      "delta": -0.77
+    },
+    "jpn_Jpan": {
+      "language": "Japanese",
+      "tier": "High",
+      "base_chrf": 30.5,
+      "finetuned_chrf": 34.47,
+      "delta": 3.97
+    },
+    "ukr_Cyrl": {
+      "language": "Ukrainian",
+      "tier": "Mid",
+      "base_chrf": 40.93,
+      "finetuned_chrf": 38.98,
+      "delta": -1.95
+    },
+    "kor_Hang": {
+      "language": "Korean",
+      "tier": "Mid",
+      "base_chrf": 26.71,
+      "finetuned_chrf": 28.38,
+      "delta": 1.67
+    },
+    "isl_Latn": {
+      "language": "Icelandic",
+      "tier": "Mid",
+      "base_chrf": 26.78,
+      "finetuned_chrf": 25.44,
+      "delta": -1.34
+    },
+    "guj_Gujr": {
+      "language": "Gujarati",
+      "tier": "Low",
+      "base_chrf": 19.96,
+      "finetuned_chrf": 17.34,
+      "delta": -2.62
+    },
+    "khm_Khmr": {
+      "language": "Khmer",
+      "tier": "Low",
+      "base_chrf": 19.48,
+      "finetuned_chrf": 15.79,
+      "delta": -3.69
+    },
+    "hau_Latn": {
+      "language": "Hausa",
+      "tier": "Collapse",
+      "base_chrf": 26.14,
+      "finetuned_chrf": 15.35,
+      "delta": -10.79
+    },
+    "bho_Deva": {
+      "language": "Bhojpuri",
+      "tier": "target",
+      "base_chrf": 22.19,
+      "finetuned_chrf": 20.42,
+      "delta": -1.77
+    }
+  },
+  "icelandic": {
+    "deu_Latn": {
+      "language": "German",
+      "tier": "High",
+      "base_chrf": 56.35,
+      "finetuned_chrf": 56.12,
+      "delta": -0.23
+    },
+    "jpn_Jpan": {
+      "language": "Japanese",
+      "tier": "High",
+      "base_chrf": 30.5,
+      "finetuned_chrf": 32.27,
+      "delta": 1.77
+    },
+    "ukr_Cyrl": {
+      "language": "Ukrainian",
+      "tier": "Mid",
+      "base_chrf": 40.93,
+      "finetuned_chrf": 41.04,
+      "delta": 0.11
+    },
+    "kor_Hang": {
+      "language": "Korean",
+      "tier": "Mid",
+      "base_chrf": 26.71,
+      "finetuned_chrf": 28.43,
+      "delta": 1.72
+    },
+    "kaz_Cyrl": {
+      "language": "Kazakh",
+      "tier": "Low",
+      "base_chrf": 26.61,
+      "finetuned_chrf": 24.08,
+      "delta": -2.53
+    },
+    "guj_Gujr": {
+      "language": "Gujarati",
+      "tier": "Low",
+      "base_chrf": 19.96,
+      "finetuned_chrf": 17.46,
+      "delta": -2.5
+    },
+    "khm_Khmr": {
+      "language": "Khmer",
+      "tier": "Low",
+      "base_chrf": 19.48,
+      "finetuned_chrf": 14.2,
+      "delta": -5.28
+    },
+    "hau_Latn": {
+      "language": "Hausa",
+      "tier": "Collapse",
+      "base_chrf": 26.14,
+      "finetuned_chrf": 20.18,
+      "delta": -5.96
+    },
+    "bho_Deva": {
+      "language": "Bhojpuri",
+      "tier": "target",
+      "base_chrf": 22.19,
+      "finetuned_chrf": 16.43,
+      "delta": -5.76
+    }
+  }
+}

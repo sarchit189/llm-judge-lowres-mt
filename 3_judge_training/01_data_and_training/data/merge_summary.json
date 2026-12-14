@@ -1,0 +1,71 @@
+{
+  "good_pairs": 14761,
+  "fragment_sources_dropped": 140,
+  "aces_rows": 24401,
+  "aces_rows_by_label": {
+    "3": 11050,
+    "1": 13351
+  },
+  "aces_rows_by_phenomena": {
+    "wrong-language-hindi": 6441,
+    "mistranslation-lexical-choice": 5092,
+    "mt-model-error": 2195,
+    "hallucination-date-time": 1910,
+    "hallucination-number": 1737,
+    "hallucination-unrelated-sentence": 1213,
+    "wrong-language-marathi": 1016,
+    "omission-minor": 926,
+    "mistranslation-negation": 831,
+    "mixed-hindi-bhojpuri": 683,
+    "mistranslation-tense": 668,
+    "hallucination-named-entity-level-1": 613,
+    "romanized-output": 520,
+    "degenerate-repetition": 187,
+    "partially-untranslated": 101,
+    "omission-major": 88,
+    "addition-minor": 47,
+    "mistranslation-grammar-agreement": 45,
+    "wrong-language-output": 28,
+    "addition-major": 24,
+    "untranslated-source-copy": 13,
+    "mistranslation-word-order": 11,
+    "wrong-language-nepali": 11,
+    "mistranslation-unspecified": 1
+  },
+  "aces_rows_by_generator": {
+    "openai/gpt-4.1": 11881,
+    "meta-llama/llama-3.1-8b-instruct": 11307,
+    "programmatic": 1213
+  },
+  "dropped": {
+    "avg: fragment/unknown source": 106,
+    "bad: chrF >= 50 and not wrong-language": 557,
+    "bad: fragment/unknown source": 118
+  },
+  "splits": {
+    "train": {
+      "per_class": 7451,
+      "total": 22353
+    },
+    "val": {
+      "per_class": 270,
+      "total": 810
+    },
+    "test": {
+      "per_class": 261,
+      "total": 783
+    }
+  },
+  "config": {
+    "BAD_CHRF_MAX": 50.0,
+    "NUMERIC_MAX_FRAC": 0.2,
+    "WRONG_LANG_MAX_FRAC": 0.3333333333333333,
+    "MISMATCH_FRAC": 0.1,
+    "NEGATION_TO_BAD": true,
+    "MIXED_POLICY": "bad",
+    "N_VAL_SRC": 500,
+    "N_TEST_SRC": 500,
+    "MAX_PER_CLASS_TRAIN": null,
+    "SEED": 42
+  }
+}

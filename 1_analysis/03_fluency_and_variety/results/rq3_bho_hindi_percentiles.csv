@@ -1,0 +1,15 @@
+who,Hindi outputs percentile
+humans,5.4
+fluency (Qwen2.5-7B),94.4
+GPT-4.1,32.7
+Claude-4,21.4
+DeepSeek-V3,73.4
+CommandA,52.4
+Qwen3-235B,67.7
+Llama-4-Maverick,53.8
+AyaExpanse-32B,63.9
+Qwen2.5-7B,75.1
+Llama-3.1-8B,52.2
+CommandR7B,71.1
+AyaExpanse-8B,66.8
+Mistral-7B,76.5

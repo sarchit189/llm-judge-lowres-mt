@@ -1,0 +1,28 @@
+{
+  "language": "icelandic",
+  "lp": "en-is_IS",
+  "adapter": "icelandic_synthetic_5500",
+  "n_systems": 8,
+  "spearman_rho": -0.2156,
+  "p_value": 0.6081,
+  "judge_scores": {
+    "CommandA": 85.0,
+    "Gemini-2.5-Pro": 84.72995780590718,
+    "Llama-3.1-8B": 85.0,
+    "Claude-4": 85.0,
+    "TowerPlus-72B": 85.0,
+    "Gemma-3-12B": 85.08928571428571,
+    "GPT-4.1": 85.08097165991903,
+    "TowerPlus-9B": 85.08849557522124
+  },
+  "human_scores": {
+    "Gemini 2.5 Pro": 77.5990099009901,
+    "Claude 4": 47.79950495049505,
+    "GPT 4.1": 68.00247524752476,
+    "CommandA-MT": 28.99009900990099,
+    "TowerPlus 72B": 46.336633663366335,
+    "TowerPlus 9B": 57.415841584158414,
+    "Llama 3.1 8B": 10.532178217821782,
+    "Gemma 3 12B": 16.462871287128714
+  }
+}

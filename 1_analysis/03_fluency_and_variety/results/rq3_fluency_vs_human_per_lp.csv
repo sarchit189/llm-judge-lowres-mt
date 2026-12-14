@@ -1,0 +1,15 @@
+language pair,tier,segments,human ~ fluency
+en-zh_CN,high,3564,0.129
+en-ru_RU,high,3600,0.149
+en-it_IT,high,3870,0.026
+en-cs_CZ,high,4028,0.083
+en-ja_JP,high,3402,0.025
+en-uk_UA,mid,3582,-0.035
+en-et_EE,mid,3420,-0.049
+en-sr_Cyrl_RS,mid,3708,0.156
+en-is_IS,mid,3636,-0.036
+en-ar_EG,mid,3582,-0.496
+cs-de_DE,mid,4620,0.125
+cs-uk_UA,mid,4050,0.095
+en-bho_IN,low,3402,-0.25
+en-mas_KE,very low,3330,-0.257

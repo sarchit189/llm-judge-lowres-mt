@@ -1,0 +1,103 @@
+{
+  "adapter": "/content/drive/MyDrive/qwen-bho-synthetic-6915-adapters",
+  "judge_arm": {
+    "adapter": "/content/drive/MyDrive/qwen-bho-synthetic-6915-adapters"
+  },
+  "translate_chrf": {
+    "Bhojpuri (self)": {
+      "base": 22.19,
+      "ft": 30.64,
+      "delta": 8.45,
+      "tier": "target"
+    },
+    "German": {
+      "base": 56.35,
+      "ft": 57.07,
+      "delta": 0.72,
+      "tier": "High"
+    },
+    "Japanese": {
+      "base": 30.5,
+      "ft": 33.85,
+      "delta": 3.35,
+      "tier": "High"
+    },
+    "Ukrainian": {
+      "base": 40.93,
+      "ft": 40.32,
+      "delta": -0.6,
+      "tier": "Mid"
+    },
+    "Korean": {
+      "base": 26.71,
+      "ft": 27.98,
+      "delta": 1.27,
+      "tier": "Mid"
+    },
+    "Icelandic": {
+      "base": 26.78,
+      "ft": 24.34,
+      "delta": -2.44,
+      "tier": "Mid"
+    },
+    "Kazakh": {
+      "base": 26.61,
+      "ft": 22.66,
+      "delta": -3.94,
+      "tier": "Low"
+    },
+    "Gujarati": {
+      "base": 19.96,
+      "ft": 0.83,
+      "delta": -19.13,
+      "tier": "Low"
+    },
+    "Khmer": {
+      "base": 19.48,
+      "ft": 8.89,
+      "delta": -10.59,
+      "tier": "Low"
+    },
+    "Hausa": {
+      "base": 26.14,
+      "ft": 15.85,
+      "delta": -10.29,
+      "tier": "Collapse"
+    }
+  },
+  "language_substitution": {
+    "Gujarati": {
+      "hi": 30
+    },
+    "Kazakh": {
+      "ru": 30
+    },
+    "Icelandic": {
+      "da": 2,
+      "no": 21,
+      "sv": 7
+    },
+    "Khmer": {
+      "th": 6,
+      "en": 4,
+      "zh-cn": 3,
+      "hi": 10,
+      "undetected": 2,
+      "it": 1,
+      "mk": 1,
+      "bn": 1,
+      "mr": 1,
+      "tr": 1
+    },
+    "Hausa": {
+      "hi": 11,
+      "tr": 8,
+      "id": 5,
+      "so": 2,
+      "en": 2,
+      "sw": 1,
+      "tl": 1
+    }
+  },
+  "mechanism": "Fine-tuning narrowly on Bhojpuri damages other low-resource languages by corrupting target-language selection, not just fluency. The failure resolves as either (a) total substitution with a single well-represented neighbor when one exists (Gujarati->Hindi, Kazakh->Russian), (b) substitution distributed across a neighbor family when no single dominant neighbor exists (Icelandic->Scandinavian), or (c) unstable multilingual collapse when no neighbor exists at all (Khmer, Hausa). Hindi/Devanagari recurs as a fallback even for linguistically unrelated languages (Khmer, Hausa), suggesting it partly reflects general adapter saturation rather than purely typological proximity."
+}

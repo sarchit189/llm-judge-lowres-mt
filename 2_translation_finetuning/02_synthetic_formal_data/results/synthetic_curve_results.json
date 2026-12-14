@@ -1,0 +1,39 @@
+{
+  "experiment": "synthetic_formal_domain_curve",
+  "model": "Qwen2.5-7B-Instruct",
+  "data_source": "GPT-4.1 synthetic (CC-News + Wikipedia)",
+  "evaluation": "FLORES+ gold references (bho_Deva)",
+  "baselines": {
+    "no_finetuning": 23.67,
+    "nilayshenai_5000_casual": 23.2
+  },
+  "curve": {
+    "1000": {
+      "val_losses": [
+        0.8552483916282654,
+        0.8056115508079529,
+        0.8001699447631836
+      ],
+      "flores_chrf": 26.788,
+      "delta": 3.118
+    },
+    "5000": {
+      "val_losses": [
+        0.7278692722320557,
+        0.6928706765174866,
+        0.6929718255996704
+      ],
+      "flores_chrf": 29.481,
+      "delta": 5.811
+    },
+    "6915": {
+      "val_losses": [
+        0.7077249884605408,
+        0.6723223924636841,
+        0.6735533475875854
+      ],
+      "flores_chrf": 30.628,
+      "delta": 6.958
+    }
+  }
+}

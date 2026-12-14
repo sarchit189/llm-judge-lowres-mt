@@ -1,0 +1,109 @@
+{
+  "adapter": "/content/drive/MyDrive/qwen-bho-synthetic-6915-adapters",
+  "judge": {
+    "en-bho_IN": {
+      "base": {
+        "n_total": 1500,
+        "n_parsed": 1500,
+        "parse_fail_rate": 0.0,
+        "rho": 0.0339,
+        "p": 0.1891636289213161,
+        "mean": 62.22,
+        "std": 20.27
+      },
+      "finetuned": {
+        "n_total": 1500,
+        "n_parsed": 1500,
+        "parse_fail_rate": 0.0,
+        "rho": 0.1283,
+        "p": 6.189204569329267e-07,
+        "mean": 77.75,
+        "std": 17.91
+      },
+      "delta_rho": 0.0944
+    },
+    "en-zh_CN": {
+      "base": {
+        "n_total": 1500,
+        "n_parsed": 1500,
+        "parse_fail_rate": 0.0,
+        "rho": 0.1174,
+        "p": 5.158594000106411e-06,
+        "mean": 79.76,
+        "std": 12.08
+      },
+      "finetuned": {
+        "n_total": 1500,
+        "n_parsed": 1500,
+        "parse_fail_rate": 0.0,
+        "rho": 0.1442,
+        "p": 2.025038628052216e-08,
+        "mean": 81.92,
+        "std": 11.7
+      },
+      "delta_rho": 0.0268
+    },
+    "cs-de_DE": {
+      "base": {
+        "n_total": 1500,
+        "n_parsed": 1498,
+        "parse_fail_rate": 0.0013,
+        "rho": 0.0989,
+        "p": 0.00012567902697825173,
+        "mean": 76.24,
+        "std": 16.06
+      },
+      "finetuned": {
+        "n_total": 1500,
+        "n_parsed": 1496,
+        "parse_fail_rate": 0.0027,
+        "rho": 0.0389,
+        "p": 0.13233219032678717,
+        "mean": 78.32,
+        "std": 17.13
+      },
+      "delta_rho": -0.06
+    },
+    "en-is_IS": {
+      "base": {
+        "n_total": 1500,
+        "n_parsed": 1500,
+        "parse_fail_rate": 0.0,
+        "rho": 0.0566,
+        "p": 0.028251481603018495,
+        "mean": 77.22,
+        "std": 15.39
+      },
+      "finetuned": {
+        "n_total": 1500,
+        "n_parsed": 1500,
+        "parse_fail_rate": 0.0,
+        "rho": 0.0437,
+        "p": 0.09053725441267917,
+        "mean": 79.93,
+        "std": 15.11
+      },
+      "delta_rho": -0.0129
+    }
+  },
+  "translate": {
+    "bho_Deva": {
+      "language": "Bhojpuri",
+      "base_chrf": 22.19,
+      "finetuned_chrf": 30.64,
+      "delta": 8.45
+    },
+    "kaz_Cyrl": {
+      "language": "Kazakh",
+      "base_chrf": 26.61,
+      "finetuned_chrf": 22.66,
+      "delta": -3.94
+    },
+    "isl_Latn": {
+      "language": "Icelandic",
+      "base_chrf": 26.78,
+      "finetuned_chrf": 24.34,
+      "delta": -2.44
+    }
+  }
+}

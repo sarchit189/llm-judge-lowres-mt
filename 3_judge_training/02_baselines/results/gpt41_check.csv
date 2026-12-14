@@ -1,0 +1,5 @@
+gpt_input,subset,n,GPT-4.1,your judge (trained),your judge (base),cometkiwi22_trunc400,cometkiwi22_full,your judge minus GPT (95% CI)
+trunc400,real Bhojpuri,3028,0.419,0.156,0.092,0.146,0.188,"[-0.306, -0.214]"
+trunc400,"real Bhojpuri, without GPT-4.1's own outputs",2848,0.424,0.161,0.085,0.142,0.185,"[-0.308, -0.218]"
+full,real Bhojpuri,3143,0.497,0.152,0.086,0.145,0.191,"[-0.389, -0.302]"
+full,"real Bhojpuri, without GPT-4.1's own outputs",2954,0.505,0.158,0.08,0.141,0.187,"[-0.39, -0.301]"

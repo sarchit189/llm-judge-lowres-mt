@@ -1,0 +1,19 @@
+,human mean,human rank,base Qwen rank,trained judge rank
+Gemini-2.5-Pro,94.9,1,10,8
+Algharb,91.1,2,11,6
+Wenyiil,90.9,3,7,4
+Claude-4,83.2,4,9,9
+GPT-4.1,82.8,5,12,14
+TranssionTranslate,79.5,6,13,3
+DeepSeek-V3,77.3,7,3,7
+Llama-4-Maverick,76.4,8,16,5
+NLLB,75.6,9,14,10
+CommandA,72.6,10,6,12
+Yolu,72.4,11,2,11
+TranssionMT,70.1,12,15,1
+COILD-BHO,68.7,13,18,13
+ONLINE-B,67.2,14,8,2
+IRB-MT,59.6,15,4,17
+Gemma-3-27B,56.0,16,5,16
+SalamandraTA,35.7,17,17,15
+Shy,1.7,18,1,18

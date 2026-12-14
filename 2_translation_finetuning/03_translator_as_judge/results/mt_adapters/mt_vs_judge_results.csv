@@ -1,0 +1,11 @@
+chars,model,kind,flores_chrF++,all_3402,real_bhojpuri,real_bhojpuri_ci,systems_18
+400,base Qwen,untrained,23.67,-0.007,0.086,"[0.05, 0.122]",-0.139
+400,MT-1000,trained to TRANSLATE,26.79,0.032,0.063,"[0.027, 0.099]",0.201
+400,MT-5000,trained to TRANSLATE,29.48,0.064,0.092,"[0.057, 0.131]",0.222
+400,MT-6915,trained to TRANSLATE,30.63,0.067,0.091,"[0.057, 0.127]",0.251
+400,judge n22353,trained to JUDGE,,0.285,0.153,"[0.118, 0.188]",0.517
+1000,base Qwen,untrained,23.67,0.019,0.123,"[0.087, 0.158]",-0.03
+1000,MT-1000,trained to TRANSLATE,26.79,0.049,0.11,"[0.076, 0.144]",-0.022
+1000,MT-5000,trained to TRANSLATE,29.48,0.105,0.157,"[0.12, 0.19]",0.094
+1000,MT-6915,trained to TRANSLATE,30.63,0.083,0.13,"[0.093, 0.164]",0.168
+1000,judge n22353,trained to JUDGE,,0.298,0.168,"[0.133, 0.204]",0.505

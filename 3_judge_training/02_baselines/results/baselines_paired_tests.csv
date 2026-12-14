@@ -1,0 +1,13 @@
+your judge minus,split,delta,ci,verdict
+Your judge: base Qwen [trunc400],real Bhojpuri,0.067,"[0.027, 0.114]",yours BETTER
+Your judge: base Qwen [trunc400],all,0.292,"[0.242, 0.342]",yours BETTER
+COMETKiwi-22 [trunc400],real Bhojpuri,0.007,"[-0.037, 0.054]",no clear difference
+COMETKiwi-22 [trunc400],all,0.295,"[0.239, 0.351]",yours BETTER
+COMETKiwi-22 [full],real Bhojpuri,-0.035,"[-0.081, 0.012]",no clear difference
+COMETKiwi-22 [full],all,0.268,"[0.21, 0.325]",yours BETTER
+COMET-22 (with reference) [full],real Bhojpuri,-0.092,"[-0.136, -0.044]",yours WORSE
+COMET-22 (with reference) [full],all,0.007,"[-0.037, 0.053]",no clear difference
+GPT-4.1 judge (GEMBA-DA) [full],real Bhojpuri,-0.338,"[-0.38, -0.292]",yours WORSE
+GPT-4.1 judge (GEMBA-DA) [full],all,-0.199,"[-0.243, -0.157]",yours WORSE
+chrF++ (with reference) [full],real Bhojpuri,-0.225,"[-0.266, -0.182]",yours WORSE
+chrF++ (with reference) [full],all,-0.14,"[-0.181, -0.099]",yours WORSE

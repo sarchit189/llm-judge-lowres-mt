@@ -1,0 +1,6 @@
+comparison,difference,95% CI,significant
+Trained judge (400 chars)  minus  Base Qwen (400 chars),0.656,"[-0.18, 1.34]",no
+Trained judge (1000 chars)  minus  Base Qwen (1000 chars),0.535,"[-0.37, 1.26]",no
+"Trained judge (400 chars)  minus  Trained to translate, 6.9k (400 chars)",0.266,"[-0.47, 0.97]",no
+Trained judge (400 chars)  minus  COMETKiwi-22 (full),0.514,"[-0.38, 1.29]",no
+GPT-4.1 GEMBA-DA (full)  minus  Trained judge (400 chars),0.225,"[-0.34, 0.82]",no

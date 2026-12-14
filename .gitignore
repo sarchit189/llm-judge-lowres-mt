@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+.env
+wmt-mist/
+wmt25-general-mt/
+.DS_Store

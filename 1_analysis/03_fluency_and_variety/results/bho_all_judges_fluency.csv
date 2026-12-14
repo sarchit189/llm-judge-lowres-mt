@@ -1,0 +1,11 @@
+subset,judge,raw corr. with fluency,fluency reliance (partial),ci (300 boots),corr. with human
+all,base Qwen,-0.025,-0.028,"[-0.064, 0.005]",-0.007
+all,trained judge,-0.242,-0.184,"[-0.213, -0.152]",0.285
+all,MT-trained (6.9k),-0.135,-0.123,"[-0.155, -0.091]",0.067
+all,COMETKiwi (400 chars),0.147,0.149,"[0.113, 0.181]",-0.01
+all,GPT-4.1 (full text),-0.133,-0.014,"[-0.046, 0.021]",0.484
+real Bhojpuri,base Qwen,-0.121,-0.112,"[-0.147, -0.073]",0.086
+real Bhojpuri,trained judge,-0.102,-0.086,"[-0.122, -0.054]",0.153
+real Bhojpuri,MT-trained (6.9k),-0.168,-0.159,"[-0.191, -0.123]",0.091
+real Bhojpuri,COMETKiwi (400 chars),0.02,0.037,"[-0.002, 0.073]",0.146
+real Bhojpuri,GPT-4.1 (full text),-0.097,-0.049,"[-0.084, -0.009]",0.491

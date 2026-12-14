@@ -1,0 +1,19 @@
+system left out,base Qwen,trained judge,gain without it
+Shy,0.022,0.426,0.404
+TranssionMT,-0.218,0.618,0.836
+IRB-MT,-0.051,0.434,0.485
+Gemma-3-27B,-0.051,0.434,0.485
+SalamandraTA,-0.301,0.434,0.735
+ONLINE-B,-0.086,0.645,0.731
+GPT-4.1,-0.15,0.578,0.728
+DeepSeek-V3,-0.179,0.534,0.713
+CommandA,-0.098,0.505,0.603
+Llama-4-Maverick,-0.162,0.547,0.709
+TranssionTranslate,-0.15,0.549,0.699
+Yolu,-0.113,0.505,0.618
+COILD-BHO,-0.218,0.475,0.693
+Wenyiil,-0.162,0.512,0.674
+Gemini-2.5-Pro,-0.135,0.537,0.672
+NLLB,-0.169,0.502,0.671
+Algharb,-0.135,0.525,0.66
+Claude-4,-0.137,0.522,0.659

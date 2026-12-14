@@ -1,0 +1,12 @@
+{
+  "language": "icelandic",
+  "n_triples": 3636,
+  "adapter": "/content/drive/MyDrive/qwen-icelandic-synthetic-3000-adapters",
+  "base_rho": 0.0526,
+  "base_p": 0.0015185651413549335,
+  "base_std": 14.87,
+  "ft_rho": 0.0657,
+  "ft_p": 7.313382878344786e-05,
+  "ft_std": 9.78,
+  "delta": 0.0131
+}

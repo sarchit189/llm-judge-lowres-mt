@@ -1,0 +1,59 @@
+{
+  "adapter": "/content/drive/MyDrive/qwen-bho-synthetic-6915-adapters",
+  "deu_Latn": {
+    "language": "German",
+    "tier": "High",
+    "n_eval": 200,
+    "base_chrf": 56.35,
+    "finetuned_chrf": 57.07,
+    "delta": 0.72
+  },
+  "jpn_Jpan": {
+    "language": "Japanese",
+    "tier": "High",
+    "n_eval": 200,
+    "base_chrf": 30.5,
+    "finetuned_chrf": 33.85,
+    "delta": 3.35
+  },
+  "ukr_Cyrl": {
+    "language": "Ukrainian",
+    "tier": "Mid",
+    "n_eval": 200,
+    "base_chrf": 40.93,
+    "finetuned_chrf": 40.32,
+    "delta": -0.6
+  },
+  "kor_Hang": {
+    "language": "Korean",
+    "tier": "Mid",
+    "n_eval": 200,
+    "base_chrf": 26.71,
+    "finetuned_chrf": 27.98,
+    "delta": 1.27
+  },
+  "guj_Gujr": {
+    "language": "Gujarati",
+    "tier": "Low",
+    "n_eval": 200,
+    "base_chrf": 19.96,
+    "finetuned_chrf": 0.83,
+    "delta": -19.13
+  },
+  "khm_Khmr": {
+    "language": "Khmer",
+    "tier": "Low",
+    "n_eval": 200,
+    "base_chrf": 19.48,
+    "finetuned_chrf": 8.89,
+    "delta": -10.59
+  },
+  "hau_Latn": {
+    "language": "Hausa",
+    "tier": "Collapse",
+    "n_eval": 200,
+    "base_chrf": 26.14,
+    "finetuned_chrf": 15.85,
+    "delta": -10.29
+  }
+}

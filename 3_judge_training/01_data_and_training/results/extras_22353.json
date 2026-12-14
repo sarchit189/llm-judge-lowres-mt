@@ -1,0 +1,104 @@
+{
+  "aces_pref_acc": 0.9759,
+  "aces_by_phenomenon": {
+    "wrong-language-hindi": {
+      "mean": 1.0,
+      "count": 232
+    },
+    "mistranslation-lexical-choice": {
+      "mean": 0.957,
+      "count": 185
+    },
+    "mt-model-error": {
+      "mean": 0.986,
+      "count": 69
+    },
+    "hallucination-number": {
+      "mean": 1.0,
+      "count": 52
+    },
+    "hallucination-date-time": {
+      "mean": 1.0,
+      "count": 49
+    },
+    "wrong-language-marathi": {
+      "mean": 1.0,
+      "count": 40
+    },
+    "hallucination-unrelated-sentence": {
+      "mean": 1.0,
+      "count": 37
+    },
+    "omission-minor": {
+      "mean": 0.939,
+      "count": 33
+    },
+    "mistranslation-negation": {
+      "mean": 0.929,
+      "count": 28
+    },
+    "hallucination-named-entity-level-1": {
+      "mean": 1.0,
+      "count": 25
+    },
+    "mistranslation-tense": {
+      "mean": 0.76,
+      "count": 25
+    },
+    "mixed-hindi-bhojpuri": {
+      "mean": 1.0,
+      "count": 17
+    },
+    "romanized-output": {
+      "mean": 1.0,
+      "count": 15
+    },
+    "degenerate-repetition": {
+      "mean": 1.0,
+      "count": 6
+    },
+    "partially-untranslated": {
+      "mean": 1.0,
+      "count": 5
+    },
+    "addition-minor": {
+      "mean": 0.667,
+      "count": 3
+    },
+    "mistranslation-grammar-agreement": {
+      "mean": 1.0,
+      "count": 2
+    },
+    "wrong-language-output": {
+      "mean": 1.0,
+      "count": 2
+    },
+    "omission-major": {
+      "mean": 1.0,
+      "count": 2
+    },
+    "mistranslation-word-order": {
+      "mean": 1.0,
+      "count": 1
+    },
+    "untranslated-source-copy": {
+      "mean": 1.0,
+      "count": 1
+    }
+  },
+  "en-is_IS": {
+    "trained": 0.0586,
+    "base": 0.0782,
+    "segments": 3636
+  },
+  "en-zh_CN": {
+    "trained": 0.112,
+    "base": 0.1234,
+    "segments": 3564
+  },
+  "cs-de_DE": {
+    "trained": 0.0125,
+    "base": 0.045,
+    "segments": 4620
+  }
+}
